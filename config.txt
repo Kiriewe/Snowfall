@@ -1,0 +1,22 @@
+# Настройки снегопада с параллаксом / Snowfall with Parallax Configuration
+#
+# 1. Стартовая цветовая тема / Startup color theme:
+#    Допустимые значения: от 1 до 5 / Values from 1 to 5
+#    1 - White (Классический белый снег / Classic white snow)
+#    2 - Blue (Голубой снегопад / Marine cyan-blue)
+#    3 - Silver (Серебряный снегопад / Metallic grey-blue)
+#    4 - Gold (Золотой снегопад / Golden-orange)
+#    5 - Rainbow (Радужный снегопад / Rainbow colored flakes)
+theme = 1
+#
+# 2. Количество снежинок на экране / Total snowflake count:
+#    Значения от 10 до 500 (по умолчанию: 150) / Number of snowflakes
+flake_count = 150
+#
+# 3. Максимальная амплитуда ветра / Wind speed amplitude:
+#    Значения от 0.0 до 5.0 (по умолчанию: 1.5). Регулирует снос снежинок ветром.
+wind_speed = 1.5
+#
+# 4. Базовая скорость падения снега / Base fall speed:
+#    Значения от 0.1 до 3.0 (по умолчанию: 0.8) / Base falling speed
+fall_speed = 0.8
